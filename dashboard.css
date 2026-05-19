@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+html, body {
+    height: 100%; /* Ensure full height for the body */
+    margin: 0; /* Remove default margin */
+}
+
+body {
+    display: flex; /* Use flexbox */
+    flex-direction: column; /* Arrange children in a column */
+}
+
+header {
+    background: #150d1f;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.poster-links {
+    margin-top: 10px;
+    display: flex;
+    flex-direction:row;
+}
+.poster{
+    height: 30vh;
+}
+.poster-links a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+main {
+    flex: 1; /* Allow main to grow and fill the available space */
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    flex-direction: column; /* Arrange children in a column */
+    padding: 20px; /* Add some padding */
+}
+
+.language-section {
+    text-align: center;
+}
+
+.language-buttons {
+    margin-top: 20px;
+}
+
+.language-button {
+    display: inline-block;
+    background: #35424a;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s;
+}
+
+.language-button:hover {
+    background: #46a049;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #35424a;
+    color: white;
+    width: 100%;
+}
+.name{
+    font-size:20px;
+    color:#35424a;
+}

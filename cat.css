@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f71515;
+}
+
+.search-bar {
+    margin-bottom: 20px;
+}
+
+.category-buttons {
+    margin-bottom: 20px;
+}
+
+.category-button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.category-button:hover {
+    background-color: #0056b3;
+}
+
+.category {
+    display: none;
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #27d55e;
+    background-color: rgb(51, 31, 223);
+}
